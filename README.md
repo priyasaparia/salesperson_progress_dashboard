@@ -1,3 +1,9 @@
+Got it — you want README content for GitHub, but since you uploaded a `.pbix` file (Power BI report), I’ll create a README tailored for a **Sales Person Report Dashboard** project.
+
+Here’s a polished example you can use:
+
+---
+
 # Sales Person Report Dashboard
 
 ## 📊 Overview
@@ -32,10 +38,14 @@ The **Sales Person Report Dashboard** is an interactive Power BI project designe
 2. Clone this repository:
 
    ```bash
- (https://github.com/priyasaparia/salesperson_progress_dashboard.git)
+  (https://github.com/priyasaparia/salesperson_progress_dashboard.git)
    ```
 3. Open `sales_person_report.pbix` in Power BI Desktop.
 4. Interact with the dashboard to explore insights.
+
+## 📸 Dashboard Preview
+
+*(Insert screenshot of your dashboard here)*
 
 ## 🎯 Use Cases
 
@@ -48,3 +58,7 @@ The **Sales Person Report Dashboard** is an interactive Power BI project designe
 
 This project is licensed under the **MIT License** – feel free to modify and distribute.
 
+---
+
+If you want, I can also **add a sample dashboard preview image and badges** so your README looks professional on GitHub.
+Do you want me to make that enhanced version?
