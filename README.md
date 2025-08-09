@@ -32,7 +32,7 @@ The **Sales Person Report Dashboard** is an interactive Power BI project designe
 2. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/sales-person-report.git
+ (https://github.com/priyasaparia/salesperson_progress_dashboard.git)
    ```
 3. Open `sales_person_report.pbix` in Power BI Desktop.
 4. Interact with the dashboard to explore insights.
